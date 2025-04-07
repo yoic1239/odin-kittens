@@ -1,2 +1,21 @@
-<h1>Kittens#new</h1>
-<p>Find me in app/views/kittens/new.html.erb</p>
+<h1>Create Kitten</h1>
+
+<%= form_with model: @kitten do |form| %>
+  <div>
+    <%= form.label :name %>
+    <%= form.text_field :name %>
+  </div>
+  <div>
+    <%= form.label :age %>
+    <%= form.number_field :age, min: 0 %>
+  </div>
+  <div>
+    <%= form.label :cuteness %>
+    <%= form.number_field :cuteness, min: 0, max: 10 %>
+  </div>
+  <div>
+    <%= form.label :softness %>
+    <%= form.number_field :softness, min: 0, max: 10 %>
+  </div>
+  <%= form.submit %>
+<% end %>
