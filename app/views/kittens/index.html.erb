@@ -1,5 +1,9 @@
 <h1>All Kittens</h1>
 
+<% if flash[:notice] %>
+  <div class="notice"><%= flash[:notice] %></div>
+<% end %>
+
 <%= link_to "Create Kitten", new_kitten_path %>
 
 <ol>

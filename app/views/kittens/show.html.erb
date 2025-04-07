@@ -1,5 +1,9 @@
 <h1>Kittens <%= @kitten.id%></h1>
 
+<% if flash[:notice] %>
+  <div class="notice"><%= flash[:notice] %></div>
+<% end %>
+
 <%= link_to "View All Kittens", kittens_path %>
 
 <p>Name: <%= @kitten.name %></p>
